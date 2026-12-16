@@ -27,7 +27,7 @@ const publications = [
 
 const text = {
   en: {
-    nav: ["About Me", "News", "Education", "Publications", "Research", "Honors"],
+    nav: ["About Me", "News", "Education", "Internships", "Publications", "Research", "Honors"],
     role: "PhD Student at CUHK",
     location: "Hong Kong SAR",
     about: "About Me",
@@ -64,10 +64,13 @@ const text = {
       ["Aug. 2026 – Present", "Joint Program, Shenzhen Loop Area Institute (SLAI)", "Shenzhen, China", "/logos/slai-emblem.png"],
       ["Sep. 2022 – 2026", "BEng in Biomedical Engineering, Southern University of Science and Technology", "Shenzhen, China", "/logos/sustech-emblem.png"],
     ],
-    updated: "Last updated: August 2026",
+    internships: "Internships",
+    internshipRole: "Health Algorithm Engineer Intern, Shokz",
+    internshipDates: "Dec. 2026 – Present",
+    updated: "Last updated: December 2026",
   },
   zh: {
-    nav: ["个人简介", "动态", "教育经历", "论文", "科研经历", "荣誉奖项"],
+    nav: ["个人简介", "动态", "教育经历", "实习经历", "论文", "科研经历", "荣誉奖项"],
     role: "香港中文大学博士研究生",
     location: "中国香港",
     about: "个人简介",
@@ -104,7 +107,10 @@ const text = {
       ["2026.08 – 至今", "深圳河套学院（SLAI），联合培养", "中国深圳", "/logos/slai-emblem.png"],
       ["2022.09 – 2026", "南方科技大学，生物医学工程学士", "中国深圳", "/logos/sustech-emblem.png"],
     ],
-    updated: "最后更新：2026年8月",
+    internships: "实习经历",
+    internshipRole: "韶音科技，健康算法工程师实习生",
+    internshipDates: "2026.12 – 至今",
+    updated: "最后更新：2026年12月",
   },
 };
 
@@ -130,7 +136,7 @@ export default function Home() {
     document.documentElement.lang = next === "zh" ? "zh-CN" : "en";
   };
 
-  const ids = ["about", "news", "education", "publications", "research", "honors"];
+  const ids = ["about", "news", "education", "internships", "publications", "research", "honors"];
 
   return (
     <div className="site">
@@ -187,6 +193,14 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section id="internships">
+            <h1>💼 {t.internships}</h1>
+            <article className="research-item">
+              <h3>{t.internshipRole}</h3>
+              <p className="meta">{t.internshipDates}</p>
+            </article>
           </section>
 
           <section id="publications">
