@@ -65,7 +65,8 @@ const text = {
       ["Sep. 2022 – 2026", "BEng in Biomedical Engineering, Southern University of Science and Technology", "Shenzhen, China", "/logos/sustech-emblem.png"],
     ],
     internships: "Internships",
-    internshipRole: "Health Algorithm Engineer Intern, Shokz",
+    internshipCompany: "Shokz",
+    internshipRole: "Health Algorithm Engineer Intern",
     internshipDates: "Dec. 2026 – Present",
     updated: "Last updated: December 2026",
   },
@@ -108,7 +109,8 @@ const text = {
       ["2022.09 – 2026", "南方科技大学，生物医学工程学士", "中国深圳", "/logos/sustech-emblem.png"],
     ],
     internships: "实习经历",
-    internshipRole: "韶音科技，健康算法工程师实习生",
+    internshipCompany: "韶音科技",
+    internshipRole: "健康算法工程师实习生",
     internshipDates: "2026.12 – 至今",
     updated: "最后更新：2026年12月",
   },
@@ -197,10 +199,16 @@ export default function Home() {
 
           <section id="internships">
             <h1>💼 {t.internships}</h1>
-            <article className="research-item">
-              <h3>{t.internshipRole}</h3>
-              <p className="meta">{t.internshipDates}</p>
-            </article>
+            <ul className="education-list">
+              <li>
+                <img src="/logos/shokz-logo.png" alt="" aria-hidden="true" />
+                <div className="education-details">
+                  <strong>{t.internshipDates}</strong>
+                  <span>{t.internshipCompany}</span>
+                  <em>{t.internshipRole}</em>
+                </div>
+              </li>
+            </ul>
           </section>
 
           <section id="publications">
