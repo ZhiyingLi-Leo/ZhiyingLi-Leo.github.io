@@ -158,7 +158,9 @@ export default function Home() {
 
       <div className="layout">
         <aside className="profile">
-          <div className="avatar" aria-label={language === "zh" ? "个人照片占位" : "Profile photo placeholder"}>ZL</div>
+          <div className="avatar">
+            <img src="/profile.webp" alt={language === "zh" ? "李志颖" : "Zhiying Li"} />
+          </div>
           <h2>{language === "zh" ? "李志颖" : "Zhiying Li"}</h2>
           <p className="profile-role">{t.role}</p>
           <ul className="profile-links">
